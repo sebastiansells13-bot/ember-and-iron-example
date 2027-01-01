@@ -18,7 +18,7 @@
     return select.options[select.selectedIndex];
   }
 
-  function recalc() {
+  function recalc(e) {
     var itemType = document.getElementById("item-type");
     var material = document.getElementById("material");
     var engraving = document.getElementById("engraving");
@@ -29,7 +29,9 @@
     var mult = Number(selected(material).dataset.mult);
     var fee = Number(selected(engraving).dataset.fee);
     var qty = Math.max(1, Math.min(20, Number(quantityEl.value) || 1));
-    quantityEl.value = qty;
+    // Tidy the box only once the visitor is done typing; rewriting it on every
+    // keystroke turned "clear, then type 5" into 15.
+    if (e && e.type === "change") quantityEl.value = qty;
 
     var perItem = base * mult + fee;
     var total = perItem * qty;
