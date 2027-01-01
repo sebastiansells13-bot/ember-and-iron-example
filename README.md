@@ -26,7 +26,7 @@ under `/a/`, so it sets `<base href="/ember-and-iron-example/">`. Change that to
 `/` on a custom domain.
 
 The GitHub Actions workflow (`.github/workflows/deploy.yml`) reflects this too — it's
-five lines shorter than the Eleventy ones because there's nothing to build; it just
+about half the length of the Eleventy ones because there's nothing to build; it just
 uploads the repo as-is.
 
 This is the right choice for a genuinely simple site that will rarely change and
