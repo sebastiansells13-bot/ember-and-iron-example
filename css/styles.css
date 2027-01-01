@@ -22,6 +22,12 @@ html {
   scroll-behavior: smooth;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   margin: 0;
   background: var(--bg);
@@ -48,6 +54,21 @@ a {
   padding: 0 1.5rem;
 }
 
+/* Visible only when reached with the Tab key. */
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -10rem;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
 .ember-text {
   background: linear-gradient(90deg, var(--ember-1), var(--ember-2));
   -webkit-background-clip: text;
@@ -69,7 +90,11 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 4.25rem;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  min-height: 4.25rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
 }
 
 .brand {
@@ -88,7 +113,8 @@ a {
 
 .site-nav ul {
   display: flex;
-  gap: 1.75rem;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -111,8 +137,12 @@ a {
   border-bottom-color: var(--ember-1);
 }
 
-.nav-toggle {
-  display: none;
+/* The nav wraps to several rows on a phone; let it scroll away instead of
+   covering the page. */
+@media (max-width: 48rem) {
+  .site-header {
+    position: static;
+  }
 }
 
 /* Hero */

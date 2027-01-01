@@ -5,12 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Custom Order Estimate — Ember &amp; Iron</title>
 <meta name="description" content="Get an instant rough estimate for a custom forged piece — price and lead time, based on item type, material, and engraving.">
+<link rel="canonical" href="https://sebastiansells13-bot.github.io/ember-and-iron-example/custom-order.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ember &amp; Iron">
+<meta property="og:title" content="Custom Order Estimate — Ember &amp; Iron">
+<meta property="og:description" content="Get an instant rough estimate for a custom forged piece — price and lead time, based on item type, material, and engraving.">
+<meta property="og:url" content="https://sebastiansells13-bot.github.io/ember-and-iron-example/custom-order.html">
+<meta property="og:image" content="https://sebastiansells13-bot.github.io/ember-and-iron-example/img/social-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap">
@@ -27,6 +36,7 @@
   </div>
 </header>
 
+<main id="main" tabindex="-1">
 <section class="hero" style="padding:4rem 0 3rem;">
   <div class="wrap">
     <h1>Custom Order <span class="ember-text">Estimate</span></h1>
@@ -72,7 +82,7 @@
         <div class="calc-result__row"><span>Material adjustment</span><span id="r-material">×1.0</span></div>
         <div class="calc-result__row"><span>Engraving</span><span id="r-engraving">$0</span></div>
         <div class="calc-result__row"><span>Quantity</span><span id="r-qty">1</span></div>
-        <div class="calc-result__total">
+        <div class="calc-result__total" role="status">
           <span>Estimated total</span>
           <span class="amount" id="r-total">$0</span>
         </div>
@@ -82,11 +92,12 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <span>&copy; 2026 Ember &amp; Iron</span>
-    <span><a href="contact.html">hello@emberandiron.example</a> · (555) 555-0133</span>
+    <span>&copy; 2027 Ember &amp; Iron</span>
+    <span><a href="mailto:hello@emberandiron.example">hello@emberandiron.example</a> · (555) 555-0133</span>
   </div>
 </footer>
 
